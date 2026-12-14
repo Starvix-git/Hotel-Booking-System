@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Page metadata and shared site styles. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | Local Service Finder</title>
+    <link rel="stylesheet" href="mk.css">
+</head>
+<body class="auth-page">
+    <main class="auth-card">
+        <h1>Create your account</h1>
+        <p>Join Local Service Finder and get started today.</p>
+
+        <!-- auth.js sends these fields to the server to create a database account. -->
+        <form class="auth-form" data-auth-form="signup" novalidate>
+            <label for="signup-name">Full name</label>
+            <input id="signup-name" name="name" type="text" autocomplete="name" required>
+
+            <label for="signup-email">Email</label>
+            <input id="signup-email" name="email" type="email" autocomplete="email" required>
+
+            <label for="signup-password">Password</label>
+            <div class="password-row">
+                <input id="signup-password" name="password" type="password" minlength="8" autocomplete="new-password" required>
+                <button type="button" data-toggle-target="signup-password">Show</button>
+            </div>
+
+            <p class="auth-message" role="alert" aria-live="polite"></p>
+            <button type="submit">Create account</button>
+        </form>
+
+        <div class="auth-links">
+            <a href="INDEX.HTML#Home">Back home</a>
+            <a href="provider.html">Become a provider</a>
+            <a href="login.html">Already have an account?</a>
+        </div>
+    </main>
+    <!-- Handles password visibility and API feedback. -->
+    <script src="auth.js"></script>
+</body>
+</html>

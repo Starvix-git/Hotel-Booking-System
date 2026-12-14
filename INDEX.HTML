@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Page metadata, mobile viewport settings, and shared stylesheet. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LOCAL SERVICE FINDER</title>
+    <link rel="stylesheet" href="mk.css">
+</head>
+<body>
+
+    <!-- Main site navigation and account links. -->
+    <header id="header">
+       <div class="headerlogo">
+        <h3>LOCAL SERVICE FINDER</h3>
+       </div>
+        <nav id="nav">
+            <a href="INDEX.HTML#Home">Home</a>
+            <a href="provider.html">Provider</a>
+            <a href="INDEX.HTML#service">Find a service</a>
+            <a href="INDEX.HTML#contact">Contact</a>
+        </nav>
+        <div class="logins">
+            <a href="login.html">Login</a>
+            <a href="signup.html">SignUp</a>
+        </div>
+
+    </header>
+
+    <!-- Homepage introduction. -->
+    <section id="Home">
+      
+         
+        <h2 id="hh">Find Local service Provider near you:</h2>
+        <p id="pp">
+            Easily find trusted service providers in your area:
+        </p>
+     </section>
+
+
+
+
+     <!-- Service search controls and cards for the available service categories. -->
+     <section id="service">
+
+         <!-- Search providers by service and an optional partial location match. -->
+         <form class="such-box" id="provider-search">
+            <label for="search-service">Which service are you looking for?</label>
+            <select id="search-service" name="service" required>
+                <option value="electrician">Electrician</option>
+                <option value="plumber">Plumber</option>
+                <option value="mechanic">Mechanic</option>
+                <option value="carpenter">Carpenter</option>
+                <option value="painter">Painter</option>
+                <option value="cleaner">Cleaner</option>
+                <option value="gardener">Gardener</option>
+                <option value="roofer">Roofer</option>
+                <option value="appliance-repair">Appliance repair</option>
+                <option value="hvac-repair">HVAC / AC repair</option>
+                <option value="moving">Moving services</option>
+                <option value="handyman">Handyman</option>
+                <option value="software">Software</option>
+                <option value="others">Others</option>
+            </select>
+            <label for="search-location">Location (optional)</label>
+            <input id="search-location" name="location" type="text" placeholder="Enter a city or area">
+            <button class="search" type="submit">Search</button>
+            <p id="search-message" role="status" aria-live="polite"></p>
+            <div id="search-results" class="provider-results" aria-live="polite"></div>
+        </form>
+        
+        <h2>Popular Services</h2>
+
+        <!-- Each data-service value matches a provider category and is sent to the API by home.js. -->
+        <div class="All pro">
+
+        <div class="pro" data-service="electrician">
+            <h3>Electrician</h3>
+            <button type="button" data-view-service>View providers</button>
+            <div class="provider-results" hidden aria-live="polite"></div>
+        </div>
+
+        <div class="pro" data-service="plumber">
+            <h3>Plumber</h3>
+            <button type="button" data-view-service>View providers</button>
+            <div class="provider-results" hidden aria-live="polite"></div>
+        </div>
+
+        <div class="pro" data-service="mechanic">
+            <h3>Mechanic</h3>
+            <button type="button" data-view-service>View providers</button>
+            <div class="provider-results" hidden aria-live="polite"></div>
+
+        </div>
+
+
+        <div class="pro" data-service="carpenter">
+            <h3>Carpenter</h3>
+            <button type="button" data-view-service>View providers</button>
+            <div class="provider-results" hidden aria-live="polite"></div>
+
+        </div>
+
+        <div class="pro" data-service="painter">
+            <h3>Painter</h3>
+            <button type="button" data-view-service>View providers</button>
+            <div class="provider-results" hidden aria-live="polite"></div>
+        </div>
+
+        <div class="pro" data-service="cleaner">
+            <h3>Cleaner</h3>
+            <button type="button" data-view-service>View providers</button>
+            <div class="provider-results" hidden aria-live="polite"></div>
+        </div>
+
+        <div class="pro" data-service="gardener">
+            <h3>Gardener</h3>
+            <button type="button" data-view-service>View providers</button>
+            <div class="provider-results" hidden aria-live="polite"></div>
+        </div>
+
+        <div class="pro" data-service="roofer">
+            <h3>Roofer</h3>
+            <button type="button" data-view-service>View providers</button>
+            <div class="provider-results" hidden aria-live="polite"></div>
+        </div>
+
+        <div class="pro" data-service="appliance-repair">
+            <h3>Appliance repair</h3>
+            <button type="button" data-view-service>View providers</button>
+            <div class="provider-results" hidden aria-live="polite"></div>
+        </div>
+
+        <div class="pro" data-service="hvac-repair">
+            <h3>HVAC / AC repair</h3>
+            <button type="button" data-view-service>View providers</button>
+            <div class="provider-results" hidden aria-live="polite"></div>
+        </div>
+
+        <div class="pro" data-service="moving">
+            <h3>Moving services</h3>
+            <button type="button" data-view-service>View providers</button>
+            <div class="provider-results" hidden aria-live="polite"></div>
+        </div>
+
+        <div class="pro" data-service="handyman">
+            <h3>Handyman</h3>
+            <button type="button" data-view-service>View providers</button>
+            <div class="provider-results" hidden aria-live="polite"></div>
+        </div>
+
+        <div class="pro" data-service="software">
+            <h3>Software services</h3>
+            <button type="button" data-view-service>View providers</button>
+            <div class="provider-results" hidden aria-live="polite"></div>
+        </div>
+
+        <div class="pro" data-service="others">
+            <h3>Other services</h3>
+            <button type="button" data-view-service>View providers</button>
+            <div class="provider-results" hidden aria-live="polite"></div>
+        </div>
+
+        </div>
+     </section>
+
+<!-- Contact form for questions and feedback; it is not connected to a server endpoint yet. -->
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>
+        Have a question, feedback, or need help finding a service provider?
+        Our support team is here to help.
+    </p>
+    <form action="#contact" method="post">
+            <label for="contact-name">Full name</label>
+            <input id="contact-name" name="name" type="text" placeholder="Enter your name" autocomplete="name" required>
+
+            <label for="contact-email">Email</label>
+            <input id="contact-email" type="email" name="email" placeholder="Enter your email" autocomplete="email" required>
+
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" placeholder="Type your message here" rows="5" required></textarea>
+
+            <button type="submit">Send message</button>
+       </form>
+</section>
+
+     <!-- Site copyright. -->
+     <footer>
+        <p>
+            &copy;2026 Local service finder
+        </p>
+     </footer>
+
+    <!-- Loads provider data from the API when a visitor selects a service card. -->
+    <script src="home.js"></script>
+</body>
+</html>

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Page metadata, mobile viewport settings, and shared stylesheet. -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Become a Provider | Local Service Finder</title>
+    <link rel="stylesheet" href="mk.css">
+    
+</head>
+<body>
+    <!-- Main site navigation and account links. -->
+    <header id="header">
+        <div class="headerlogo">
+            <h3>LOCAL SERVICE FINDER</h3>
+        </div>
+        <nav id="nav">
+            <a href="INDEX.HTML#Home">Home</a>
+            <a href="provider.html">Provider</a>
+            <a href="INDEX.HTML#service">Find a service</a>
+            <a href="INDEX.HTML#contact">Contact</a>
+        </nav>
+        <div class="logins">
+            <a href="login.html">Login</a>
+            <a href="signup.html">SignUp</a>
+        </div>
+    </header>
+
+    <main>
+        <!-- provider.js submits this form to the C# provider-registration endpoint. -->
+        <section id="Providers">
+            <h2>Register as a service provider</h2>
+            <p>Join Local Service Finder and let customers discover your services.</p>
+
+            <form class="form" id="provider-form">
+                <label for="provider-name">Full name</label>
+                <input id="provider-name" name="name" type="text" placeholder="Enter your name" autocomplete="name" required>
+
+                <label for="provider-contact">Contact</label>
+                <input id="provider-contact" name="contact" type="tel" placeholder="Enter your phone number" autocomplete="tel" required>
+
+                <label for="provider-email">Email</label>
+                <input id="provider-email" name="email" type="email" placeholder="Enter your email" autocomplete="email" required>
+
+                <label for="provider-location">Location</label>
+                <input id="provider-location" name="location" type="text" placeholder="Enter your location" autocomplete="address-level2" required>
+
+                <label for="provider-service">Service type</label>
+                <select name="service" id="provider-service" required>
+                    <option value="" disabled selected>Select a service</option>
+                    <option value="electrician">Electrician</option>
+                    <option value="plumber">Plumber</option>
+                    <option value="mechanic">Mechanic</option>
+                    <option value="carpenter">Carpenter</option>
+                    <option value="painter">Painter</option>
+                    <option value="cleaner">Cleaner</option>
+                    <option value="gardener">Gardener</option>
+                    <option value="roofer">Roofer</option>
+                    <option value="appliance-repair">Appliance repair</option>
+                    <option value="hvac-repair">HVAC / AC repair</option>
+                    <option value="moving">Moving services</option>
+                    <option value="handyman">Handyman</option>
+                    <option value="software">Software</option>
+                    <option value="others">Others</option>
+                </select>
+
+                <label for="provider-about">About your service</label>
+                <textarea name="about" id="provider-about" placeholder="Describe the service you provide" rows="5" required></textarea>
+                 
+                <label for="provider-password">Password</label>
+                <input id="provider-password" name="password" type="password" placeholder="Create a password" required>
+
+                <label for="provider-years-of-experience">Years of experience</label>
+                <input id="provider-years-of-experience" name="yearsOfExperience" type="number" min="0" max="80" step="1" placeholder="Enter years of experience" required>
+
+                <button type="submit">Register</button>
+                <p id="form-message" role="status"></p>
+            </form>
+        </section>
+    </main>
+
+    <!-- Site copyright. -->
+    <footer>
+        <p>&copy; 2026 Local Service Finder</p>
+    </footer>
+
+    <!-- Connects the provider form to POST /api/providers. -->
+    <script src="provider.js"></script>
+</body>
+</html>
